@@ -1,0 +1,8 @@
+*
+!.gitignore
+!README.md
+!Dockerfile
+!requirements.txt
+!.env.example
+!app/
+!worker.py
